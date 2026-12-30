@@ -30,6 +30,7 @@ public class StudentProfileService {
 
         // Step 3: Connect profile with student
         profile.setStudent(student);
+        System.out.println("hello");
 
         // Step 4: Save profile
         return profileRepository.save(profile);
